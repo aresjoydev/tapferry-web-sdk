@@ -1,0 +1,48 @@
+{
+  "name": "tapferry-web-sdk",
+  "version": "1.0.0",
+  "description": "TapFerry 딥링크 Web SDK",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.ko.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "homepage": "https://tapferry.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aresjoydev/tapferry-web-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aresjoydev/tapferry-web-sdk/issues"
+  },
+  "keywords": [
+    "deeplink",
+    "web-sdk",
+    "smart-banner",
+    "analytics",
+    "tapferry"
+  ],
+  "author": "",
+  "license": "SEE LICENSE IN LICENSE",
+  "devDependencies": {
+    "terser": "^5.46.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.2"
+  }
+}
